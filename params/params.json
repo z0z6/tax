@@ -1,0 +1,178 @@
+{
+  "app": "asystent-pit",
+  "version": "2026-11-19",
+  "updatedAt": "2026-11-19T19:00:00+01:00",
+  "message": "Stan na 19.11.2026: skala 2027 czeka na decyzję Prezydenta.",
+  "years": {
+    "2025": {
+      "status": "final",
+      "statusLabel": "obowiązuje (rozliczenie PIT za 2025 r. – zakończone)",
+      "scale": [
+        {
+          "upTo": 120000,
+          "rate": 0.12
+        },
+        {
+          "upTo": null,
+          "rate": 0.32
+        }
+      ],
+      "taxReducingAmount": 3600,
+      "freeAmount": 30000,
+      "zusLimit": 260190,
+      "avgWage": 8673,
+      "minWage": 4666,
+      "minHourly": 30.5,
+      "youthLimit": 85528,
+      "kup": {
+        "monthly": 250,
+        "monthlyIncreased": 300,
+        "annual": 3000,
+        "annualMulti": 4500,
+        "annualIncreased": 3600,
+        "annualIncreasedMulti": 5400,
+        "zleceniePct": 0.2,
+        "autorskiePct": 0.5,
+        "autorskieLimit": 120000
+      },
+      "zus": {
+        "emerytalna": 0.0976,
+        "rentowa": 0.015,
+        "chorobowa": 0.0245,
+        "zdrowotna": 0.09
+      },
+      "solidarity": {
+        "threshold": 1000000,
+        "rate": 0.04
+      },
+      "notes": [
+        "Skala 12% / 32%, próg 120 000 zł, kwota wolna 30 000 zł."
+      ],
+      "sources": [
+        {
+          "title": "podatki.gov.pl – skala podatkowa",
+          "url": "https://www.podatki.gov.pl/pit/"
+        }
+      ]
+    },
+    "2026": {
+      "status": "final",
+      "statusLabel": "obowiązuje",
+      "scale": [
+        {
+          "upTo": 120000,
+          "rate": 0.12
+        },
+        {
+          "upTo": null,
+          "rate": 0.32
+        }
+      ],
+      "taxReducingAmount": 3600,
+      "freeAmount": 30000,
+      "zusLimit": 282600,
+      "avgWage": 9420,
+      "minWage": 4806,
+      "minHourly": 31.4,
+      "youthLimit": 85528,
+      "kup": {
+        "monthly": 250,
+        "monthlyIncreased": 300,
+        "annual": 3000,
+        "annualMulti": 4500,
+        "annualIncreased": 3600,
+        "annualIncreasedMulti": 5400,
+        "zleceniePct": 0.2,
+        "autorskiePct": 0.5,
+        "autorskieLimit": 120000
+      },
+      "zus": {
+        "emerytalna": 0.0976,
+        "rentowa": 0.015,
+        "chorobowa": 0.0245,
+        "zdrowotna": 0.09
+      },
+      "solidarity": {
+        "threshold": 1000000,
+        "rate": 0.04
+      },
+      "notes": [
+        "Skala 12% / 32%, próg 120 000 zł, kwota wolna 30 000 zł (bez zmian od 2022 r.).",
+        "Limit 30-krotności podstawy składek emerytalno-rentowych: 282 600 zł (30 × 9 420 zł, M.P. 2025 poz. 1206).",
+        "Płaca minimalna 4 806 zł, stawka godzinowa 31,40 zł."
+      ],
+      "sources": [
+        {
+          "title": "podatki.gov.pl – rozliczenie umowy zlecenia (skala 2026)",
+          "url": "https://www.podatki.gov.pl/pit/osoba-nieprowadzaca-dzialalnosci-gospodarczej/rozliczenie-osob-26-60/rozliczenie-z-dochodow-z-umowy-zlecenia-lub-o-dzielo/"
+        },
+        {
+          "title": "ZUS – wysokość składek 2026",
+          "url": "https://www.zus.pl/pl/baza-wiedzy/skladki-wskazniki-odsetki/skladki/wysokosc-skladek-na-ubezpieczenia-spoleczne"
+        }
+      ]
+    },
+    "2027": {
+      "status": "pending",
+      "statusLabel": "ustawa uchwalona (Sejm 5.11, Senat 6.11.2026) – czeka na decyzję Prezydenta",
+      "scale": [
+        {
+          "upTo": 130000,
+          "rate": 0.12
+        },
+        {
+          "upTo": 150000,
+          "rate": 0.24
+        },
+        {
+          "upTo": null,
+          "rate": 0.32
+        }
+      ],
+      "taxReducingAmount": 3600,
+      "freeAmount": 30000,
+      "zusLimit": 299130,
+      "avgWage": 9971,
+      "minWage": 4950,
+      "minHourly": 32.3,
+      "youthLimit": 85528,
+      "kup": {
+        "monthly": 250,
+        "monthlyIncreased": 300,
+        "annual": 3000,
+        "annualMulti": 4500,
+        "annualIncreased": 3600,
+        "annualIncreasedMulti": 5400,
+        "zleceniePct": 0.2,
+        "autorskiePct": 0.5,
+        "autorskieLimit": 120000
+      },
+      "zus": {
+        "emerytalna": 0.0976,
+        "rentowa": 0.015,
+        "chorobowa": 0.0245,
+        "zdrowotna": 0.09
+      },
+      "solidarity": {
+        "threshold": 1000000,
+        "rate": 0.05
+      },
+      "notes": [
+        "Nowa skala z ustawy: 12% do 130 000 zł, 24% od 130 000 do 150 000 zł, 32% powyżej 150 000 zł – pod warunkiem podpisu Prezydenta.",
+        "W razie weta zostaje skala 12% / 32% z progiem 120 000 zł.",
+        "Płaca minimalna 4 950 zł (Dz.U. 2026 poz. 1213), stawka godzinowa 32,30 zł.",
+        "Limit 30-krotności – wartość prognozowana, ostateczna po ogłoszeniu w Monitorze Polskim."
+      ],
+      "sources": [
+        {
+          "title": "money.pl – Senat przyjął zmiany w PIT, decyzja Prezydenta",
+          "url": "https://www.money.pl/podatki/zmiany-w-podatkach-senat-zdecydowal-teraz-czas-na-ruch-prezydenta-7348086529518048a.html"
+        },
+        {
+          "title": "pit.pl – płaca minimalna 2027",
+          "url": "https://www.pit.pl/?p=56422"
+        }
+      ]
+    }
+  }
+}

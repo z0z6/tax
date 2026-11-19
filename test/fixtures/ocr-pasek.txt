@@ -1,0 +1,27 @@
+ALFA SYSTEMY Sp. z o.o.
+
+ul. Przykładowa 12, 00-950 Warszawa NIP 5260250995
+
+PASEK WYNAGRODZENIA
+
+Lista płac za: październik 2026         Data wypłaty: 10.11.2026
+
+Pracownik: Anna Przykładowa     Stanowisko: specjalista
+
+Wymiar etatu: 1/1
+
+Wynagrodzenie zasadnicze                                                                       11 500,00
+Premia regulaminowa                                                                        1 000,00
+Razem brutto                                                                                12 500,00
+Składka emerytalna 9,76%                                                                   1 220,00
+Składka rentowa 1,5%                                                                          187,50
+Składka chorobowa 2,45%                                                                         306,25
+Razem składki ZUS pracownika                                                              1:713,75
+Ubezpieczenie zdrowotne 9%                                                                             970,76
+Koszty uzyskania przychodu                                                                       250,00
+Podstawa opodatkowania                                                                       10 724,00
+Kwota zmniejszająca podatek                                                                    300,00
+Zaliczka na podatek dochodowy                                                                987,00
+PPK - wpłata pracodawcy 1,5%                                                                      187,50
+Do wypłaty                                                                                             8 828,49
+Przychód narastająco od początku roku                                                 112 000,00

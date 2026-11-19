@@ -1,0 +1,14 @@
+BETA SERWIS S.A.                          Lista płac nr 09/2026
+
+Okres rozliczeniowy: 01.09.2026 - 30.09.2026
+Nazwisko i imię: Kowalski Jan    PESEL 90010112349
+Wymiar czasu pracy: 1/2
+
+Brutto        Ski. emer.   Ski. rent.   Skł. chor.
+3 200,00      312,32       48,00        78,40
+
+Ub. zdrow.   KUP
+248,52       250,00
+
+Zaliczka PIT
+1,00
