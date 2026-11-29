@@ -57,7 +57,7 @@ npm run dist:linux   # AppImage
 npm run dist:win     # Windows portable .exe
 ```
 
-GitHub Actions (`.github/workflows/build.yml`) buduje AppImage, portable .exe i APK (Android, Capacitor). Tag `v*` tworzy wydanie z plikami. Stały klucz podpisu APK: sekrety `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD` (bez nich powstaje APK debug).
+GitHub Actions (`.github/workflows/build.yml`) buduje AppImage, portable .exe i APK (Android, Capacitor). Tag `v*` tworzy wydanie z plikami. Stały klucz podpisu APK: sekrety `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD` (bez nich powstaje tylko testowy APK debug, a wydanie z tagu `v*` kończy się błędem). Klucz utworzysz poleceniem `keytool -genkeypair -v -keystore asystent-pit.jks -alias asystentpit -keyalg RSA -keysize 4096 -validity 10000`.
 
 ## Zastrzeżenie
 
